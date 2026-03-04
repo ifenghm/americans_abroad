@@ -31,21 +31,6 @@ erDiagram
     FVAP_SOURCE ||--o{ OVERSEAS_POPULATION_BY_REGION : "OCPA report (9 regions)"
 ```
 
-### Overseas population by region (2016 estimates)
-
-```mermaid
-pie title Estimated U.S. Citizens Abroad by Region (2016)
-    "Western Europe" : 1637000
-    "North America (excl. USA)" : 1060000
-    "East Asia & Pacific" : 870000
-    "Latin America & Caribbean" : 860000
-    "Middle East & North Africa" : 290000
-    "Other / Unknown" : 273000
-    "Sub-Saharan Africa" : 180000
-    "South & Central Asia" : 120000
-    "Eastern Europe & Central Asia" : 110000
-```
-
 ## Installation
 
 Requires Python 3.12+.
